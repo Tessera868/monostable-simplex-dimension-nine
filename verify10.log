@@ -1,0 +1,8 @@
+rooted-tree counts for orders 1..n = [1, 1, 2, 4, 9, 20, 48, 115, 286, 719]
+verified distinct exhaustively generated rooted trees = 719
+positive exact LDL pivots = 6471
+positive Sylvester leading principal determinants = 6471
+minimum exact scaled pivot = 15706632282956103172652991353620428208091865107912992142791355287/415418695612236117898538773592470136115642654225971273307300
+minimum exact scaled leading principal determinant = 40324420
+certificate SHA256 = a2c4f2ca357352b4f49ef8b80151a89ec04e5c722099651091f848bb3b208b00
+PASS: all certificates strictly positive definite on H

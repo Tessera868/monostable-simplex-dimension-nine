@@ -1,0 +1,5 @@
+plane/unordered tree counts: [(1, 1), (1, 1), (2, 2), (5, 4), (14, 9), (42, 20), (132, 48), (429, 115), (1430, 286), (4862, 719)]
+Certified trees: 719 positive exact non-leading polynomial coefficients: 6471
+Coefficient minima: [1, 22, 205, 1060, 3340, 6616, 8181, 4710, 955, 32]
+SHA256: 1b30e2838bab24cdc4f89648548f91c164fb585f771f0e445b7fe5b1029160be
+PASS: exact positive definiteness on sum-zero subspace for all rooted trees.

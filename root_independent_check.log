@@ -1,0 +1,12 @@
+rooted unordered size 2 count 1
+rooted unordered size 3 count 2
+rooted unordered size 4 count 4
+rooted unordered size 5 count 9
+rooted unordered size 6 count 20
+rooted unordered size 7 count 48
+rooted unordered size 8 count 115
+rooted unordered size 9 count 286
+rooted unordered size 10 count 719
+ALL 719 independent canonical trees exactly positively definite on sum-zero space
+Minimum exact elimination pivot: 15706632282956103172652991353620428208091865107912992142791355287/415418695612236117898538773592470136115642654225971273307300
+Input SHA256: a2c4f2ca357352b4f49ef8b80151a89ec04e5c722099651091f848bb3b208b00
